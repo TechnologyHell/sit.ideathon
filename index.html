@@ -8,7 +8,10 @@
     </title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta content="" name="keywords">
-    <meta content="" name="description">
+    <meta content="SIT Ideathon 5.0 - 28th January 2027 at SIT Campus, Siliguri. Total prize pool worth ₹30,000." name="description">
+    <meta property="og:title" content="SIT Ideathon 5.0">
+    <meta property="og:description" content="28th January 2027 at SIT Campus, Siliguri. Total prize pool worth ₹30,000.">
+    <meta property="og:image" content="img/ideathon5_poster.jpg">
 
     <!-- Favicon -->
     <link href="img/logo_favicon.png" rel="icon">
@@ -42,30 +45,29 @@
         </div>
     </div> 
     <!-- Spinner End -->
-    <div id="highlightsModal" class="modal">
-        <div class="modal-content">
-            <span class="close">&times;</span>
-            <h2>Highlights</h2>
-            <p>📢 Registration Deadline: Dec 15th</p>
-            <p>🏆 Prizes worth ₹1,00,000!</p>
-            <p>🎉 200+ participants already registered!</p>
-            <button onclick="window.location.href='register.html'">Register Now</button>
-        </div>
-    </div>
 
     <!-- Popup HTML -->
     <div class="popup-overlay" id="popup">
-        <div class="popup-content">
-            <button class="popup-close-top-right" onclick="closePopup()">×</button>
-            <h2 class="content-title">SIT Ideathon 4.0</h2>
-            <p>
-                🏆 <span class="popup-highlight">Win Rs 10,000</span> prize money for the best idea!<br>
-                🎯 Top 3 winners will receive <span class="popup-highlight">exclusive support</span> through the SIT Incubation Center.<br>
-                🌟 And that's not all - many more surprises await you!
-            </p>
-            <a class="popup-know-more" href="pages/events.html" >Know More</a>
-
+        <div class="popup-content" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+            <button class="popup-close-top-right" onclick="closePopup()" aria-label="Close">×</button>
+            <span class="popup-eyebrow">Registrations Open</span>
+            <h2 class="content-title" id="popup-title">SIT Ideathon 5.0</h2>
+            <div class="popup-prize">
+                <span class="popup-prize-amount">₹30,000</span>
+                <span class="popup-prize-label">Total Prize Pool</span>
+            </div>
+            <ul class="popup-facts">
+                <li><i class="fa fa-calendar-alt"></i>28th Jan 2027</li>
+                <li><i class="fa fa-clock"></i>10 AM – 5 PM</li>
+                <li><i class="fa fa-map-marker-alt"></i>SIT Campus, Siliguri</li>
+            </ul>
+            <p class="popup-note">Top 3 teams get <span class="popup-highlight">exclusive support</span> from the SIT Incubation Center.</p>
+            <div class="popup-actions">
+                <a class="popup-know-more" href="https://forms.gle/6TUoFqTs6sBL5dxP8" target="_blank" rel="noopener">Register Now</a>
+                <a class="popup-link" href="pages/events.html">Know More →</a>
+            </div>
         </div>
+    </div>
     </div>
 
     <!-- Navbar Start -->
@@ -112,7 +114,7 @@
                 </div>
             </div>
             <div class="owl-carousel-item position-relative">
-                <img class="img-fluid" src="img/carousel-2.jpg" alt="">
+                <img class="img-fluid" src="img/carousel-7.jpg" alt="SIT Ideathon 4.0 winners receiving their prize">
                   <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center" style="background: rgba(24, 29, 56, .7);">
                     <div class="container">
                         <div class="row justify-content-start">
@@ -149,7 +151,7 @@
                         <div class="row justify-content-start">
                             <div class="col-sm-10 col-lg-8">
                                 <h5 class="text-uppercase mb-3 animated slideInDown minor-head">Presenting</h5>
-                                <h1 class="display-3 text-white animated slideInDown major-head">SIT Ideathon 4.0 2k26</h1>
+                                <h1 class="display-3 text-white animated slideInDown major-head">SIT Ideathon 5.0 2k27</h1>
                                 <p class=" mb-4 pb-2 body-head ">This edition promises to redefine innovation with tougher challenges, brighter ideas, and unparalleled opportunities for every creative mind.</p>
                                 <a href="pages/events.html" class="btn btn-light-orange py-md-3 px-md-5 animated slideInRight">Read More</a>
 
@@ -165,7 +167,7 @@
                         <div class="row justify-content-start">
                             <div class="col-sm-10 col-lg-8">
                                 <h5 class="text-uppercase mb-3 animated slideInDown minor-head">Prizes and Achievements</h5>
-                                <h1 class="display-3 text-white animated slideInDown major-head">Winner Prize Money Worth ₹10,000!</h1>
+                                <h1 class="display-3 text-white animated slideInDown major-head">Total Prize Pool Worth ₹30,000!</h1>
                                 <p class=" mb-4 pb-2 body-head ">Showcase your ideas, compete with the best, and win cash prizes. Your journey to innovation could be the key to your success!</p>
                                 <a href="pages/events.html" class="btn btn-light-orange py-md-3 px-md-5 animated slideInRight">Read More</a>
                             </div>
@@ -242,7 +244,7 @@
                 <!-- Left Side: Text -->
                 <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.2s">
                     <h6 class="section-title bg-white text-start text-primary pe-3 minor-title">Presenting to You</h6>
-                    <h1 class="mb-4 content-title">SIT Ideathon 4.0</h1>
+                    <h1 class="mb-4 content-title">SIT Ideathon 5.0</h1>
                     <p class="mb-4 content-body">
                         SIT Ideathon aims to provide a platform for students to showcase their creativity, critical thinking, and collaborative skills.Through this platform, students can make their dreams come true by pursuing their entrepreneurial dreams in their future life. The competition is divided into two parts, one for school students of Class - XI to XII and the other for UG and PG students.
                     </p>
@@ -283,37 +285,33 @@
     <div class="container-xxl py-5">
         <div class="container">
             <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
-                <h6 class="section-title bg-white text-center text-primary px-3 minor-title">Ideathon 4.0 2K26</h6>
+                <h6 class="section-title bg-white text-center text-primary px-3 minor-title">Ideathon 5.0 2K27</h6>
                 <h1 class="mb-5 content-title">Highlights</h1>
             </div>
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="course-item bg-light">
-                        <div class="position-relative overflow-hidden">
-                            <img class="img-fluid" src="img/high3.jpg" alt="">
-                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
-                            </div>
-                        </div>
-                       </div>
+            <div class="hl-strip">
+                <div class="hl-stat wow fadeInUp" data-wow-delay="0.1s">
+                    <img class="hl-icon" src="img/icons/prize-pool.svg" alt="Trophy with coins" width="96" height="96" loading="lazy">
+                    <div class="hl-num">₹30,000</div>
+                    <div class="hl-label">Prize Pool</div>
+                    <p class="hl-text">Cash prizes for the top 3 teams</p>
                 </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s" >
-                    <div class="course-item bg-light">
-                        <div class="position-relative overflow-hidden " >
-                            <img class="img-fluid"  src="img/high1.jpg" alt="" >
-                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
-                        </div>
-                        </div>
-                    </div>
+                <div class="hl-stat wow fadeInUp" data-wow-delay="0.2s">
+                    <img class="hl-icon" src="img/icons/incubation.png" alt="SIT Incubation Cell logo" width="96" height="96" loading="lazy">
+                    <div class="hl-num">Top 3</div>
+                    <div class="hl-label">Incubation Support</div>
+                    <p class="hl-text">Exclusive support from the SIT Incubation Cell</p>
                 </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="course-item bg-light">
-                        <div class="position-relative overflow-hidden">
-                            <img class="img-fluid" src="img/high2.jpg" alt="">
-                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">  
-                            </div>
-                        </div>
-                    </div>
+                <div class="hl-stat wow fadeInUp" data-wow-delay="0.3s">
+                    <img class="hl-icon" src="img/icons/event-day.svg" alt="Calendar showing 28 January" width="96" height="96" loading="lazy">
+                    <div class="hl-num">28 Jan</div>
+                    <div class="hl-label">Event Day</div>
+                    <p class="hl-text">Sir JC Bose Seminar Hall, SIT Campus</p>
                 </div>
+                <div class="hl-stat wow fadeInUp" data-wow-delay="0.4s">
+                    <img class="hl-icon" src="img/icons/certified.svg" alt="Certificate with medal" width="96" height="96" loading="lazy">
+                    <div class="hl-num">100%</div>
+                    <div class="hl-label">Certified</div>
+                    <p class="hl-text">A certificate for every participant</p>
                 </div>
             </div>
         </div>
@@ -372,7 +370,7 @@
                         <button class="faq-toggle">+</button>
                     </div>
                     <div class="faq-answer content-body">
-                        <p>The event will be held on 20th January 2026, at the J.C Bose Seminar Hall, SIT Campus, Sukna, Siliguri.</p>
+                        <p>The event will be held on 28th January 2027, from 10:00 AM to 5:00 PM, at the Sir J.C. Bose Seminar Hall, SIT Campus, Sukna, Siliguri.</p>
                     </div>
                 </div>
 
@@ -402,14 +400,14 @@
                     <h4 class="mb-3 topic">Quick Link</h4>
                     <a class="btn btn-link" href="../pages/about.html">About Us</a>
                     <a class="btn btn-link" href="../pages/contact.html">Contact Us</a>
-                    <a class="btn btn-link" href="../pages/events.html">Ideathon 2K26</a>
+                    <a class="btn btn-link" href="../pages/events.html">Ideathon 2K27</a>
                     <a class="btn btn-link" href="../pages/register.html">Registration</a>
                     <a class="btn btn-link" href="../index.html#faq">FAQs & Help</a>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <h4 class="mb-3 topic">Contact</h4>
                     <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>SIT Campus, Sukna, Salbari</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:9002946786">+91 90029 46786</a></p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:6202540295">+91 62025 40295</a></p>
                     <a href="mailto:sitideathonofficial@gmail.com" target="_blank" class="mb-2"><i class="fa fa-envelope me-3"></i>sitideathonofficial@gmail.com</a>
                     <div class="d-flex pt-2">
                         <a href="https://www.instagram.com/sitideathonofficial" target="_blank" class="btn btn-outline-light btn-social" href=""><i class="fab fa-instagram"></i></a>

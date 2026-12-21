@@ -42,7 +42,7 @@ ol {
 
 .team-name {
     font-family: "Parkinsans", serif;
-    font-size: 3vh;
+    font-size: clamp(18px, 2.2vw, 26px);
     font-weight: 400;
 }   
 
@@ -84,7 +84,7 @@ ol {
     color: rgb(255, 179, 57); 
     font-weight: 300; 
     text-transform: uppercase; 
-    font-size: 2vh;
+    font-size: clamp(14px, 1.3vw, 18px);
 }
 
 .naac{
@@ -92,7 +92,7 @@ ol {
     color: rgb(230, 56, 21); 
     font-weight: 400; 
     text-transform: uppercase; 
-    font-size: 2vh;
+    font-size: clamp(14px, 1.3vw, 18px);
 }
 .major-head {
     font-family: "Oswald", serif;
@@ -112,7 +112,7 @@ ol {
     font-family: "Raleway", serif;
     color: rgb(152, 226, 255); 
     font-weight: 400; 
-    font-size: 2vh;
+    font-size: clamp(14px, 1.3vw, 18px);
 }
 
 .topic {
@@ -120,7 +120,7 @@ ol {
     color: rgb(255, 179, 57); 
     font-weight: 400; 
     text-transform: uppercase; 
-    font-size: 2vh;
+    font-size: clamp(14px, 1.3vw, 18px);
 }
 
 .btn-light-orange {
@@ -331,8 +331,9 @@ ol {
 }
 
 .navbar-light.sticky-top {
-    top: -100px;
-    transition: .5s;
+    position: sticky;
+    top: 0;
+    z-index: 1030;
 }
 
 @media (min-width: 992px) {
@@ -1047,13 +1048,107 @@ ol {
     text-align: center;
   }
 
-  @media (min-width: 768px) {
-    .popup-content {
-      max-width: 600px; /* Set a max width on desktop */
-      width: 50%; /* On desktop, the modal will take 80% of the screen width */
-      height: 35%; /* On desktop, increase the height of the modal */
-    }
+  /* Popup v5 - short, focused, one main action */
+  .popup-content {
+    max-width: 440px;
+    width: 90%;
+    padding: 36px 32px 28px;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
   }
+
+  .popup-eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #1a8f4c;
+    background: rgba(26, 143, 76, 0.1);
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+
+  .popup-content h2#popup-title {
+    font-size: 28px;
+    margin-bottom: 18px;
+  }
+
+  .popup-prize {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 14px 0;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #fff4ec, #ffe6d5);
+  }
+
+  .popup-prize-amount {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #e9762a;
+  }
+
+  .popup-prize-label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+  }
+
+  .popup-facts {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    font-size: 14px;
+    color: #333;
+  }
+
+  .popup-facts i {
+    color: #e9762a;
+    margin-right: 6px;
+  }
+
+  .popup-content p.popup-note {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+    color: #555;
+  }
+
+  .popup-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .popup-actions .popup-know-more {
+    width: 100%;
+    font-weight: 600;
+    padding: 14px 25px;
+  }
+
+  .popup-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2b0091;
+  }
+
+  .popup-link:hover {
+    text-decoration: underline;
+  }
+
 
   /* Close button on top-right */
   .popup-close-top-right {
@@ -1162,4 +1257,124 @@ ol {
 }
 .btn-outline-primary {
     transition: all 0.3s ease;
+}
+
+/* ===== Highlights: numbers strip (Ideathon 5.0) ===== */
+.hl-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #ececec;
+  border-bottom: 1px solid #ececec;
+}
+
+.hl-stat {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hl-stat + .hl-stat {
+  border-left: 1px solid #ececec;
+}
+
+.hl-icon {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  margin: 0 auto 16px;
+  transition: transform 0.3s ease;
+}
+
+.hl-stat:hover .hl-icon {
+  transform: translateY(-4px) scale(1.04);
+}
+
+.hl-num {
+  font-family: "Oswald", sans-serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1;
+  color: #e9762a;
+  margin-bottom: 14px;
+}
+
+.hl-label {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #181d38;
+  margin-bottom: 8px;
+}
+
+.hl-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6b6f7b;
+  max-width: 220px;
+  margin: 0 auto;
+}
+
+@media (max-width: 991px) {
+  .hl-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hl-stat + .hl-stat {
+    border-left: none;
+  }
+  .hl-stat:nth-child(even) {
+    border-left: 1px solid #ececec;
+  }
+  .hl-stat:nth-child(n+3) {
+    border-top: 1px solid #ececec;
+  }
+  .hl-icon {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 575px) {
+  .hl-num {
+    font-size: 34px;
+  }
+  .hl-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 10px;
+  }
+  .hl-label {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+  .hl-text {
+    font-size: 12px;
+  }
+  .hl-stat {
+    padding: 24px 10px;
+  }
+}
+
+/* ===== Team page ===== */
+.team-meta {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: #8a8f9c;
+}
+
+.team-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fdf1e7;
+  color: #e9762a;
+  font-family: "Parkinsans", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.team-alumni .team-name {
+  font-size: 18px;
 }
